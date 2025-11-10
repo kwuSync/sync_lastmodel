@@ -1,0 +1,22 @@
+API키 상태
+API키	koba-KODLABQ-DG6E3FQ-UXPAN5A-SBBKIXQ
+바른ID	f7af3178-efc2-4b76-bd4a-7bfb923d8a1b
+등록일	2025-5-8
+확인일	2025-5-8
+사용하고 있는 클라이언트
+번호	API키	생성일	확인일
+1	koba-KODLABQ-DG6E3FQ-UXPAN5A-SBBKIXQ
+
+2025-5-8	2025-5-8
+서버	koba-KODLABQ-DG6E3FQ-UXPAN5A-SBBKIXQ
+
+2025-5-8	2025-5-8
+
+
+🔜 앞으로 필요한 단계 추천
+Step	작업 항목	설명
+③	SBERT 임베딩 후 KMeans/DBSCAN 등으로 클러스터링	기사 묶기 (유사도 기반)
+④	생성형 요약 모델 연동 (KoGPT 등)	각 클러스터에서 대표 기사 하나만 요약
+⑤	NER 강조 처리	요약 결과에서 고유명사 강조 (TTS를 위한 anchor)
+⑥	TTS 연동 (Kakao/Google TTS)	클릭 시 뉴스 음성 재생 기능
+UI	React or Flutter로 FIGMA 구현	실제 앱 or 웹 화면 구현
